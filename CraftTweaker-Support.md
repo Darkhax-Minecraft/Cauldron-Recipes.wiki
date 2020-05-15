@@ -1,4 +1,4 @@
-As of V1.0.2 this mod has built in support for CraftTweaker. CraftTweaker is a very popular scripting framework for Minecraft that allows packs and servers to heavily customize the game. With CraftTweaker you will be able to easily add and remove the available recipes.
+As of V1.1.4 this mod has built in support for CraftTweaker. CraftTweaker is a very popular scripting framework for Minecraft that allows packs and servers to heavily customize the game. With CraftTweaker you will be able to easily add and remove the available recipes.
 
 ## Adding Recipes
 There are four components which make up a cauldron recipe.
