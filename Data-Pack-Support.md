@@ -122,20 +122,3 @@ Outputs are defined using the `result` property and are optional. There are many
   ]
 }
 ```
-
-### Loot Tables
-A loot table can be defined using the `loot` property. This is an optional property that allows you to introduce additional conditions, randomization, and complexity into the output items. The value of this property is simply the name of any loot table.
-
-**Loot Table Example**
-```json
-{
-  "type": "cauldronrecipes:cauldron_recipe",
-  "group": "torch_to_stick",
-  "input": {
-    "item": "minecraft:torch"
-  },
-  "loot": "minecraft:entities/witch"
-}
-```
-
-**Note:** Data packs are not limited to existing loot tables! You can define your own arbitrary loot tables by placing a file into the data/your_namespace/loot_tables/ directory or one of it's sub directories. The ID for custom loot tables is based on the name of your file and where you put it. The namespace is your namespace, while the path is everything after the loot_tables folder, **excluding** file extensions. For example data/your_namespace/loot_tables/ores.json would become `your_namespace:ores` and data/your_namespace/loot_tables/cauldron/ores.json would become `your_namespace:cauldron/ores.json`.
