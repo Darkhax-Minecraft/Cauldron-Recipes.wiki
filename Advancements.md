@@ -1,6 +1,6 @@
 ## Built In
 These are the built in advancements added by the mod.
-- `cauldronrecipes:use_cauldron_first_time` - Given to players when they successfully craft any cauldron recipe for the first time.
+- `cauldronrecipes:use_cauldron_first_time` - Given to players when they craft any cauldron recipe for the first time.
 - `cauldronrecipes:undyeing` - Given to players when they undye a bed, carpet, and a block of wool.
 - `cauldronrecipes:powder_king` - Given to players when they craft concrete of every color using the cauldron.
 - `cauldronrecipes:maceration` - Given to players when they craft the deflesh_head recipe.
